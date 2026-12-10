@@ -36,10 +36,6 @@ body{
     background-color : #e3daff;
 }
 
-.hidden{
-    display : none;
-}
-
 #reset-btn{
     padding : 1rem;
     font-size : 1.2rem;
@@ -72,5 +68,14 @@ body{
 }
 
 .msg-container{
-    height : 70vmin;
+    height : 100vmin;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+    flex-direction : column;
+    gap : 4rem;
+}
+
+.hidden{
+    display : none;
 }
